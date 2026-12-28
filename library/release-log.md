@@ -1,5 +1,10 @@
 # release log for the Sport-Jolt Library
 
+## Version 3.2.3 released on TBD
+
++ Updated the Jolt-JNI library to v8.1.0 .
++ Updated the OSHI library to v7.9.1 .
+
 ## Version 3.2.2 released on 20 November 2026
 
 + Updated the Jolt-JNI library to v8.0.0 .
